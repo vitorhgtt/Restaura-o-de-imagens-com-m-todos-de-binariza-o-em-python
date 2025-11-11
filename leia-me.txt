@@ -1,0 +1,18 @@
+a estrutura do trabalho consiste em:
+
+base de dados das imagens https://vc.ee.duth.gr/dibco2017/benchmark/;
+a pasta (ground_truth) com as imagens ground_truth para definir os parâmetros ideias;
+a pasta (imagens) com as imagens que serão submetidas aos métodos;
+o código fonte (main) onde todos os métodos são executados [bibliotecas: cv2; numpy; pandas; scikit-image]
+{
+pip install opencv-python
+pip install numpy
+pip install pandas
+pip install scikit-image
+}
+
+a pasta (resultados) é gerada com as imagens após a execução dos métodos; (cada vez que se roda o main essa pasta é sobreescrita);
+
+o código "analise" é onde ocorre a captação dos resultados das métricas que geram os valores PSNR e SSIM (biblioteca adicional: matplotlib [pip install matplotlib])
+
+a imagem png "analise_psnr_ssim_comparativa" é gerada ao rodar o código "analise" e gera gráficos para melhor entendimento das métricas PSNR e SSIM.
